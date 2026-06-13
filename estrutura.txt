@@ -1,0 +1,29 @@
+smartcity-platform/
+
+backend/
+│
+│   ├── routers/
+│   │   └── problems.py
+│   │
+│   ├── schemas.py
+│   ├── database.db
+|   |__ smartcity_demo.db
+│   └── main.py
+│
+├── requirements.txt
+├── render.yaml
+└── README.md
+│
+├── frontend/
+│   |__ app.js
+│   │__ style.css
+│
+├── dashboard/
+│   ├── dashboard.py
+│   ├── .streamlit
+│
+└── docs/
+    ├── index.html
+    └── README.md
+
+
